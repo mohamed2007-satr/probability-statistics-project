@@ -1,4 +1,4 @@
-Project Title: Statistical Analysis Program
+Project Title: Probability-Statistics Project
 
 Description:
 This program calculates statistical measures for a given dataset such as:
@@ -19,5 +19,4 @@ How to Run:
 2. Build the project
 3. Run the program
 
-Language Used:
-C#
+Language Used: C#
